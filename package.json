@@ -1,0 +1,44 @@
+{
+  "name": "dsh-plugin-luna-tts",
+  "version": "0.1.0",
+  "description": "Luna-TTS AI 配音 · 将中英日韩文案批量生成为独立 WAV，支持长稿分段合并与本地用量预估。",
+  "author": "chenwei1560-sudo",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "speech.js",
+    "catalog.js",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chenwei1560-sudo/dsh-plugin-luna-tts.git"
+  },
+  "homepage": "https://github.com/chenwei1560-sudo/dsh-plugin-luna-tts#readme",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "luna-tts",
+    "vuilabs",
+    "text-to-speech",
+    "配音"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1 <0.4.0-0 || >=0.3.0-rc.1 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

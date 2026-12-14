@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Luna-TTS">
+  <rect width="128" height="128" rx="32" fill="#141441"/>
+  <path d="M61 20a45 45 0 1 0 45 67A47 47 0 0 1 61 20Z" fill="#b0bcff"/>
+  <path d="M50 56v16m14-37v58m14-45v32m14-49v45m14-26v14" fill="none" stroke="#70f5cd" stroke-width="8" stroke-linecap="round"/>
+</svg>
