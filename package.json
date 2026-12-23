@@ -1,17 +1,17 @@
 {
   "name": "dsh-plugin-luna-tts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Luna-TTS AI 配音 · 将中英日韩文案批量生成为独立 WAV，支持长稿分段合并与本地用量预估。",
   "author": "chenwei1560-sudo",
   "license": "MIT",
   "type": "module",
   "main": "./index.js",
-  "icon": "./icon.svg",
+  "icon": "./icon.png",
   "files": [
     "index.js",
     "speech.js",
     "catalog.js",
-    "icon.svg",
+    "icon.png",
     "cordis.patch.yml",
     "README.md",
     "LICENSE"

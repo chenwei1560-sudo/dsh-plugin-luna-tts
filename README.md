@@ -1,4 +1,4 @@
-# Luna-TTS AI 配音
+# <img src="./icon.png" width="48" height="48" alt="VUI Labs"> Luna-TTS AI 配音
 
 在 DeepSeek Harness 里挑选音色，把短视频、课程和产品演示文案做成可交付的 WAV 文件。可以按条目分别导出，也可以把长稿分段合成为一条音轨。这是社区维护的客户端插件。
 
@@ -14,10 +14,10 @@
 
 ## 安装
 
-在 [DeepSeek Harness](https://www.deepseek.com/zh/harness/) 的插件页添加 Git 来源 `github:chenwei1560-sudo/dsh-plugin-luna-tts#v0.1.0`。也可以用 Harness 命令行安装，桌面版需已初始化并完全退出。
+在 [DeepSeek Harness](https://www.deepseek.com/zh/harness/) 的插件页添加 Git 来源 `github:chenwei1560-sudo/dsh-plugin-luna-tts#v0.1.1`。也可以用 Harness 命令行安装，桌面版需已初始化并完全退出。
 
 ```sh
-dsh plugin --profile desktop add github:chenwei1560-sudo/dsh-plugin-luna-tts#v0.1.0
+dsh plugin --profile desktop add github:chenwei1560-sudo/dsh-plugin-luna-tts#v0.1.1
 ```
 
 Web 版将 `desktop` 换成 `web`。安装后重启 Harness 并新建会话。也可以下载发布页的 tgz 包，将以上命令中的 Git 来源替换为安装包的绝对路径。插件是原生 JavaScript，无需构建，没有运行时 npm 依赖。
@@ -61,4 +61,4 @@ dsh plugin --profile desktop remove dsh-plugin-luna-tts
 
 卸载不会删除已导出的音频和个人凭据。不再使用时可单独移除 `VUILABS_API_KEY`。在源码目录使用 Node.js 22 及以上运行 `npm test`，测试使用模拟音频，不消耗项目额度。
 
-客户端代码使用 [MIT 许可证](LICENSE)。VUI Labs 的在线服务、音色和录音由相应权利人提供，不随本仓库分发。
+客户端代码使用 [MIT 许可证](LICENSE)。VUI Labs 品牌标识（`icon.png`）的权利归相应权利人所有，未纳入代码的 MIT 授权。VUI Labs 的在线服务、音色和录音由相应权利人提供，不随本仓库分发。
